@@ -17,5 +17,7 @@
  * Logged in users should be able to edit a tag that they created
  * Logged in users should be able to delete a tag that they created
 
+* (Bonus Features)
+
 # Search 
  * users can filter their notes with a search bar 
