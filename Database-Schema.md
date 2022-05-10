@@ -16,6 +16,7 @@
 | userId    | int, fk, not null (ref:users) |
 | title     | varchar, not null             |
 | content   | text, not null                |
+| notebookId| int, not null (ref:notebooks  |
 | createdAt | timestamp                     |
 | updatedAt | timestamp                     |
 
