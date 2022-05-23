@@ -12,7 +12,7 @@ C: I want to be able to create a notebook so that I can group relevant notes tog
 
 R: I want for myself to be able to see notebooks, click on them and see the notes they contain.
 
-U: I want to be able to update the title of a notebook or which notes a notebook holds.
+U: I want to be able to update the title of a notebook.
 
 D: I want to be able to delete a notebook if I no longer see a use for it.
 
